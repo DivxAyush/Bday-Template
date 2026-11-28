@@ -2,22 +2,22 @@
 // 🎂 BIRTHDAY WEBSITE CONFIGURATION
 // You can edit values here, OR simply set them in your `.env` file!
 // e.g.:
-// VITE_RECIPIENT_NAME=uknown 1
-// VITE_NICKNAME=uknown
+// VITE_RECIPIENT_NAME=Pragati Ji
+// VITE_NICKNAME=Rasmalai
 // VITE_SENDER_NAME=Ayush
 // =========================================================================
 
 // Read dynamic environment variables from .env
-const envRecipient = (typeof import.meta !== "undefined" && import.meta.env?.VITE_RECIPIENT_NAME) || "uknown 1";
-const envNickname = (typeof import.meta !== "undefined" && import.meta.env?.VITE_NICKNAME) || "uknown";
+const envRecipient = (typeof import.meta !== "undefined" && import.meta.env?.VITE_RECIPIENT_NAME) || "Pragati Ji";
+const envNickname = (typeof import.meta !== "undefined" && import.meta.env?.VITE_NICKNAME) || "Rasmalai";
 const envSender = (typeof import.meta !== "undefined" && import.meta.env?.VITE_SENDER_NAME) || "Ayush";
 const envYear = (typeof import.meta !== "undefined" && import.meta.env?.VITE_BIRTHDAY_YEAR) || "2026";
 const envPrevAge = (typeof import.meta !== "undefined" && import.meta.env?.VITE_PREV_AGE) || "22";
 const envNewAge = (typeof import.meta !== "undefined" && import.meta.env?.VITE_NEW_AGE) || "23";
 
-// Helper to format spaced-out nickname for Magazine Cover (e.g. "U K N O W N ✦")
+// Helper to format spaced-out nickname for Magazine Cover (e.g. "R A S M A L A I ✦")
 const formatSpacedName = (str) => {
-  if (!str) return "U K N O W N ✦";
+  if (!str) return "R A S M A L A I ✦";
   return str.trim().toUpperCase().split(/\s+/).map((word) => word.split("").join(" ")).join("   ") + " ✦";
 };
 
